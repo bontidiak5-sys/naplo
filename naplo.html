@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napló Rendszer</title>
+    <link rel="stylesheet" href="naplo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Napló Rendszer</h1>
+        
+        <div class="form-section">
+            <div class="form-group">
+                <label>Tantárgy:</label>
+                <select id="tantargy">
+                    <option value="">-- Válassz --</option>
+                    <option value="Matematika">Matematika</option>
+                    <option value="Magyar nyelv és irodalom">Magyar nyelv és irodalom</option>
+                    <option value="Angol">Angol</option>
+                    <option value="Történelem">Történelem</option>
+                    <option value="Fizika">Fizika</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Jegy:</label>
+                <div class="jegy-buttons">
+                    <button class="jegy-btn" data-jegy="1">1</button>
+                    <button class="jegy-btn" data-jegy="2">2</button>
+                    <button class="jegy-btn" data-jegy="3">3</button>
+                    <button class="jegy-btn" data-jegy="4">4</button>
+                    <button class="jegy-btn" data-jegy="5">5</button>
+                </div>
+            </div>
+            
+            <button id="hozzaadas-btn">Hozzáadás</button>
+        </div>
+        
+        <div class="stats">
+            <p>Összes jegy: <strong id="osszesen">0</strong></p>
+            <p>Átlag: <strong id="atlag">0.00</strong></p>
+        </div>
+        
+        <div class="list-section">
+            <h2>Jegyek</h2>
+            <ul id="jegyek-lista">
+                <!-- A jegyek ide kerülnek -->
+            </ul>
+        </div>
+    </div>
+    
+    <script src="naplo.js"></script>
+</body>
+</html>
